@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adjusting the Overall Expectations Grade Calculation</title>
+<style>
+  body { font-family: "Segoe UI", Lato, Arial, sans-serif; font-size: 1.05rem; line-height: 1.6; color: #222; background: #f5f6f8; margin: 0; padding: 1.5rem; }
+  main { max-width: 900px; margin: 0 auto; background: #fff; padding: 2rem 2.5rem; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  h1 { font-size: 2rem; margin-top: 0; color: #00395d; }
+  h2 { font-size: 1.5rem; color: #00395d; border-bottom: 2px solid #e3e7eb; padding-bottom: .3rem; margin-top: 2.25rem; }
+  h3 { font-size: 1.2rem; color: #00395d; margin-top: 1.75rem; }
+  .summary { background: #eef4f9; border-left: 5px solid #0067a5; padding: 1rem 1.25rem; border-radius: 4px; }
+  .toc { background: #fafafa; border: 1px solid #e3e7eb; padding: 1rem 1.25rem; border-radius: 4px; }
+  .toc ul { margin: .25rem 0 0; }
+  .callout { background: #fff8e5; border-left: 5px solid #e0a800; padding: 1rem 1.25rem; border-radius: 4px; margin: 1.25rem 0; }
+  .note { background: #fdecea; border-left: 5px solid #c62828; padding: 1rem 1.25rem; border-radius: 4px; margin: 1.25rem 0; }
+  .table-wrap { overflow-x: auto; margin: 1.25rem 0; }
+  table { border-collapse: collapse; width: 100%; min-width: 480px; }
+  th, td { border: 1px solid #cfd6dd; padding: .55rem .75rem; text-align: left; }
+  thead th { background: #00395d; color: #fff; }
+  tbody tr.total td { font-weight: 600; background: #f1f4f7; }
+  .properties { margin-top: 2.5rem; border-top: 1px solid #e3e7eb; padding-top: 1rem; font-size: .95rem; }
+  .properties dt { font-weight: 600; float: left; clear: left; width: 140px; }
+  .properties dd { margin: 0 0 .4rem 150px; }
+  @media (max-width: 600px) { main { padding: 1.25rem; } .properties dt { float: none; width: auto; } .properties dd { margin-left: 0; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Adjusting the Overall Expectations Grade Calculation</h1>
+
+<section class="summary" aria-labelledby="summary-heading">
+  <h2 id="summary-heading" style="margin-top:0;border:none;">Resource Summary</h2>
+  <p>In the district default settings, the Overall Expectations Grade Calculation Settings determine how the levels provided on an Overall Expectation are combined and calculated. By default this setting is configured to value the most recent three assignments within a given overall expectation, but these settings can be adjusted. The following guide shows where that can be adjusted, and explains some issues that you should be aware of when changing this from the default.</p>
+</section>
+
+<nav class="toc" aria-label="In This Article">
+  <strong>In This Article</strong>
+  <ul>
+    <li><a href="#oe-grade-settings">Overall Expectations Grade Settings</a></li>
+    <li><a href="#adjusting">Adjusting the Calculation</a></li>
+    <li><a href="#configuring-weight">Configuring the Weight of an Assignment</a></li>
+  </ul>
+</nav>
+
+<h2 id="oe-grade-settings">Overall Expectations Grade Settings</h2>
+<p>Navigate to <strong>Settings / Overall Expectations Grade Settings</strong> in PowerTeacher Pro.</p>
+<p>When Overall Expectations Weighting is selected in the Traditional Grade Settings screen, the setting in the Overall Expectations Grade Calculation Settings screen is used to determine how the levels on Overall Expectations (OEs) are calculated together.</p>
+<p>The following screenshot displays the default settings.</p>
+<!-- INSERT SCREENSHOT: Default Overall Expectations Grade Calculation Settings -->
+<ul>
+  <li>The <strong>Default Calculation</strong> is set to utilize the <strong>Most Recent Scores</strong>.</li>
+  <li>The <strong>Number of Scores</strong> field shows that when Most Recent Scores is selected, it values the most recent 3, with each equally weighted (a mean of the three most recent).</li>
+  <li>The <strong>Strand grade</strong> (which appears as a converted percentage from levels on OEs) is calculated valuing each OE the same (Mean/Average). For example, in a strand with three OEs (A1, A2, A3), each OE is equally weighted to calculate a Strand percentage.</li>
+</ul>
+
+<h2 id="adjusting">Adjusting the Calculation</h2>
+<p>If you would rather have all of the grades that have been entered included in the calculation, select a different metric. In these cases it is important that the educator uses their professional judgement to omit older, inconsistent assessment data, to ensure the “most recent and consistent evidence” (<em>Growing Success</em>) is being used to calculate the grade.</p>
+<p><strong>Mean</strong> and <strong>Weighted Mean</strong> are the two suggested alternatives, with additional configuration required when creating assignments (detailed below) if Weighted Mean is selected.</p>
+
+<div class="callout">
+  <h3 style="margin-top:0;">Why not Mode?</h3>
+  <p style="margin-bottom:0;">Mode might seem like an appropriate means of determining the most consistent grade within the evidence collected for each OE, but when PowerTeacher Pro can't locate a Mode (there are no scores the same), it opts instead to utilize the highest grade achieved, which can lead to inconsistent grading calculations. For example, a student who achieves a 1-, 1+, 2-, and 4 will be provided a 4 on the OE, when true consistency exists within the 1-2 range.</p>
+</div>
+
+<h3>Looking More Closely at Weighted Mean</h3>
+<p>In the following example, two assignments have been created that provide the student with an opportunity to demonstrate OE A1. One assignment has been heavily weighted by using the <strong>+ Weight</strong> toggle in the Assignment creation screen (see below) to adjust the Total Value. Another assignment has been lightly weighted.</p>
+<!-- INSERT SCREENSHOT: Weighted Mean example (heavily and lightly weighted assignments on A1) -->
+<p>The 4+ on the heavily weighted assignment is resulting in the level of achievement on A1 to be calculated as a 4, where the default (3 Most Recent), or a Mean calculation, would calculate those two assignments to a level 3 instead.</p>
+
+<h3>Weighted Mean Uses the Point Value of an Assignment to Determine Weight</h3>
+<p>Even though the calculation is using levels instead of points to represent achievement, an Overall Expectation Grade Setting Calculation that uses a Weighted Mean derives its weight from the point value given to an assignment, so the impact of differently weighted assignments still impacts the calculation.</p>
+
+<div class="table-wrap">
+<table>
+  <caption class="visually-hidden" style="caption-side:bottom;font-size:.9rem;color:#555;padding-top:.4rem;">Comparison of equally and variably weighted assignments</caption>
+  <thead>
+    <tr><th scope="col">Assignment Name</th><th scope="col">Equally Weighted Assignments</th><th scope="col">Variably Weighted Assignments</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Assignment #1</td><td>8/10</td><td>8/10</td></tr>
+    <tr><td>Assignment #2</td><td>7/10</td><td>35/50</td></tr>
+    <tr><td>Assignment #3</td><td>4/10</td><td>40/100</td></tr>
+    <tr class="total"><td>Category Total</td><td>19/30</td><td>83/160</td></tr>
+    <tr class="total"><td>Percentage Conversion</td><td>63%</td><td>52%</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>Note that the denominator (the value the assignment is “out of”) determines the weight of the assignment in relation to the whole category. In the Variably Weighted Assignments column, you can see that Assignment #2 is 5-times “heavier” than Assignment #1, but only half as “heavy” as Assignment #3. This can cause a number of issues if your denominator is not representative of the weight an assignment should be given. As you can see in the above table, the “out of” value greatly impacts the final percentage grade calculation.</p>
+
+<div class="note">
+  <p><strong>Proceed with Caution:</strong> If an assignment that is not very sophisticated – and only covers a small portion of the curriculum – requires the students to answer 50 questions, with each one worth 1 point, it is likely it will be entered in the gradebook as a mark out of 50. If a more sophisticated assignment is graded out of 10, it will be 5 times less impactful in the final calculation unless the Total Value is adjusted.</p>
+  <p style="margin-bottom:0;">If you won't be marking everything out of the same value, the following instructions on weighting assignments, regardless of how many marks they are “out of” is required reading.</p>
+</div>
+
+<p>Marking everything with a similar weight initially, and using professional judgement to determine which assignments should hold greater value for each individual student, is a viable assessment strategy that embraces the “creative and judicious differentiation” described on page 2 of <em>Growing Success</em>, as well as realizing <em>Learning for All</em>'s “Shared Beliefs” that:</p>
+<ul>
+  <li>each student has their own unique pattern of learning, and</li>
+  <li>fairness is not sameness</li>
+</ul>
+
+<h2 id="configuring-weight">Configuring the Weight of an Assignment</h2>
+<p>The weight of an assignment is directly related to the number of points an assignment has attributed to it, regardless of whether you are grading using levels on OEs, points, or percentages.</p>
+
+<h3>Configuring Weight on a Points Assignment</h3>
+<p>If you are grading an assignment out of a point value, you can adjust the weight of that assignment through the <strong>+Weight</strong> field in the Assignment Creation window.</p>
+<p>In the pictured example, the assignment is out of 42 points, based on the various questions on the assessment, but by clicking the <strong>+Weight</strong> button, I can manipulate the point value in the context of the whole, by adjusting the <strong>Total Value</strong> field that appears when I click the +Weight button.</p>
+<!-- INSERT SCREENSHOT: +Weight button on a 42-point assignment -->
+<p>Here I've attempted to make the assignment's Total Value 20. The program will attempt to configure the multiplier appropriately within two decimal places, to calculate a denominator more appropriate to the importance of the assignment.</p>
+<!-- INSERT SCREENSHOT: Total Value set to 20 -->
+
+<h3>Configuring Weight on a Percentage Assignment</h3>
+<p>If you are grading an assignment out of a percentage, you can still adjust the weight of that assignment through the <strong>Points</strong> field in the Assignment Creation window. By default that points value displays 100. If it is not adjusted, each percentage assignment is weighted the same in the context of the category calculation. Although there is a +Weight button that appears, in this configuration it's enough to enter the point value directly within the <strong>Points*</strong> field.</p>
+<!-- INSERT SCREENSHOT: Points field on a percentage assignment -->
+<div class="note">
+  <p style="margin:0;"><strong>Note:</strong> You will still be providing a percentage grade when you enter the student's score on the Assignment scoresheet. Do not accidentally mistake the purpose of this column and give the students 10% on an assignment out of 100%.</p>
+</div>
+
+<h2>Still have questions?</h2>
+<p>Submit a Support Ticket.</p>
+<!-- ADD LINK: Support Ticket URL -->
+
+<dl class="properties">
+  <dt>Software</dt><dd>PowerTeacher Pro</dd>
+  <dt>Sub-Categories</dt><dd>PTP-Report Cards, Documentation</dd>
+  <dt>Audience</dt><dd>Secondary Educator</dd>
+  <dt>Published</dt><dd>10/20/26</dd>
+</dl>
+
+</main>
+</body>
+</html>
